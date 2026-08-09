@@ -9,12 +9,10 @@
 
 <p align="center">
   <a href="https://yu-fangxu.github.io/">Fangxu Yu</a><sup>1</sup>,
-  <a href="https://zinanlin.me/">Zinan Lin</a><sup>2</sup>,
-  <a href="https://xiaodongagi.github.io/">Xiaodong Liu</a><sup>2</sup>,
   <a href="https://weijia-xu.github.io/">Weijia Xu</a><sup>2</sup>,
   <a href="https://www.microsoft.com/en-us/research/people/michaelxu/">Michael Xu</a><sup>2</sup>,
   <a href="https://tianyizhou.github.io/">Tianyi Zhou</a><sup>3</sup>,
-  <a href="https://www.microsoft.com/en-us/research/people/jfgao/">Jianfeng Gao</a><sup>2</sup>
+  <a href="https://zinanlin.me/">Zinan Lin</a><sup>2</sup>
 </p>
 
 <p align="center">

@@ -1,3 +1,5 @@
+
+
 <h1 align="center">
   W2S-OPD: Weak-to-Strong On-Policy Distillation
 </h1>
@@ -64,7 +66,7 @@ teacher = softmax(z_proxy)
 
 ## 📖 Citation
 
-If you find this work useful, please consider cite:
+If you find this work useful, please consider citing:
 
 ```bibtex
 @article{yu2026weak,
